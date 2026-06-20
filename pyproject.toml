@@ -1,0 +1,20 @@
+[project]
+name = "finance-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ddgs>=9.14.4",
+    "duckduckgo-search>=8.1.1",
+    "fastapi>=0.138.0",
+    "groq>=1.4.0",
+    "openai>=2.43.0",
+    "packaging>=26.2",
+    "phidata>=2.7.10",
+    "python-dotenv>=1.2.2",
+    "python-multipart>=0.0.32",
+    "sqlalchemy>=2.0.51",
+    "uvicorn>=0.49.0",
+    "yfinance>=1.4.1",
+]

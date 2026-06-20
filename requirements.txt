@@ -1,0 +1,13 @@
+python-dotenv
+yfinance
+packaging
+duckduckgo-search
+fastapi
+uvicorn
+groq
+phidata
+ddgs
+openai
+sqlalchemy
+python-multipart
+
